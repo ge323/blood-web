@@ -1,0 +1,161 @@
+/* reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul, li{ list-style: none; }
+a{
+    color: #333;
+    text-decoration: none;
+}
+img{
+    display: block;
+}
+.wrap{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+/* header */
+.header{
+    width: 100%;
+    height: 80px;
+}
+.header .wrap{
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* logo */
+.header .logo img{
+    width: 210px;
+    height: 60px;
+    object-fit: contain;
+    padding-bottom: 10px;
+}
+
+
+/* menu */
+.header .menu{
+    display: flex;
+    gap: 80px;
+}
+.header .menu a{
+    font-weight: bold;
+    border-bottom: 3px solid transparent;  /* 평소엔 투명한 선 */
+    padding-bottom: 5px;
+    transition: all 0.5s;                  /* 기본 상태에 둠 */
+}
+.header .menu a:hover{
+    border-bottom-color: #642222;          /* 색만 바뀜 */
+}
+
+
+/* right */
+.header .right{
+    display: flex;
+    gap: 15px;
+}
+.header .right a{
+    font-weight: bold;
+}
+
+
+/* visual */
+.visual{
+    height: 600px;
+    width: 100%;
+}
+.visual img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+/* con1 */
+.con1{
+    padding: 60px 0; /* 고정 height 대신 위아래 여백 */
+}
+.con1 .title{
+    border-left: 5px solid #333;
+    padding-left: 15px;
+    margin-bottom: 40px;
+    text-align: left;
+}
+.con1 .bbox{
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+.con1 .box{
+    flex: 1; /* 세 박스 같은 너비 */
+    text-align: center;
+}
+.con1 .img img{
+    border-radius: 100%;
+    border: dashed #c2acac 2px;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin: 0 auto; 
+}
+.con1 .txt{
+    margin-top: 20px;
+}
+
+
+/* con2 */
+.con2{
+    padding: 60px 0; /* 고정 height 대신 위아래 여백 */
+}
+
+.con2 .title{
+    border-left: 5px solid #333;
+    padding-left: 15px;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.con2 table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.con2 table th{
+    border-bottom: 1px solid #ccc;
+    padding: 7px;
+    background-color: #e7e7e7;
+}
+.con2 table td{
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+    padding: 8px;
+}
+
+
+/* footer */
+footer{
+    height: 120px;
+    width: 100%;
+    border-top: 1px solid #ccc;
+    align-items: center;
+}
+footer .box{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+footer p{
+    color: #333;
+    position: relative;
+    left: 80px;
+    top: 10px;
+    
+}
+footer .logo img{
+    width: 150px;
+}
